@@ -30,7 +30,7 @@ No sign-ups. No subscriptions. No touching your router settings.
 ### Cool Stuff Inside
 
 - **Single Standalone `.exe`:** Download, double-click, play. No installer, no extra runtimes needed.
-- **macOS Liquid Glass UI:** Translucent, smooth, and syncs naturally with your wallpaper (including Wallpaper Engine).
+- **Liquid Glass UI:** Translucent, smooth, and syncs naturally with your wallpaper (including Wallpaper Engine).
 - **Optional Room Password:** Keep random people out of your lobby.
 - **Mini Room Chat:** Quick built-in chat with unread indicator so you don't even have to alt-tab to share your game port.
 - **1-Click Playful Ping:** Hit **Ping** next to a friend's name to check live latency (ms) and nudge them with a random casual message.
