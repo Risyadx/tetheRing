@@ -11,7 +11,7 @@ Remember the good old days of hauling laptops over to a friend's house so everyo
 **tetheRing** does the exact same thing, except over the internet.
 
 Think of it like a **private virtual living room**:
-- When you **Host** a room, tetheRing creates a temporary virtual network adapter on your Windows PC and gives you a private LAN address (`10.99.0.1`).
+- When you **Host** a room, tetheRing creates a temporary virtual network adapter on your Windows PC and gives you a private LAN address (`for example: 10.99.0.1`).
 - You get a **Room Code** (`TTHR-...`) and send it to your friends on Discord/WhatsApp.
 - When your friends **Join**, they get `10.99.0.2`, `10.99.0.3`, and so on.
 - To Windows and your games, it looks like everyone is sitting on the same couch plugged into the exact same router.
