@@ -11,9 +11,9 @@ Remember the good old days of hauling laptops over to a friend's house so everyo
 **tetheRing** does the exact same thing, except over the internet.
 
 Think of it like a **private virtual living room**:
-- When you **Host** a room, tetheRing creates a temporary virtual network adapter on your Windows PC and gives you a private LAN address (`for example: 10.99.0.1`).
-- You get a **Room Code** (`TTHR-...`) and send it to your friends on Discord/WhatsApp.
-- When your friends **Join**, they get `10.99.0.2`, `10.99.0.3`, and so on.
+- When you **Host** a room, tetheRing creates a temporary virtual network adapter on your Windows PC and gives you a private LAN address (`for example: 10.42.0.1`).
+- You get a short 8-character **Room Code** (like `R7K2-9MXP`) and send it to your friends on Discord/WhatsApp.
+- When your friends **Join**, they get `10.42.0.2`, `10.42.0.3`, and so on.
 - To Windows and your games, it looks like everyone is sitting on the same couch plugged into the exact same router.
 
 No sign-ups. No subscriptions. No touching your router settings.
@@ -30,10 +30,10 @@ No sign-ups. No subscriptions. No touching your router settings.
 ### Cool Stuff Inside
 
 - **Single Standalone `.exe`:** Download, double-click, play. No installer, no extra runtimes needed.
-- **Liquid Glass UI:** Translucent, smooth, and syncs naturally with your wallpaper (including Wallpaper Engine).
-- **Optional Room Password:** Keep random people out of your lobby.
-- **Mini Room Chat:** Quick built-in chat with unread indicator so you don't even have to alt-tab to share your game port.
-- **1-Click Playful Ping:** Hit **Ping** next to a friend's name to check live latency (ms) and nudge them with a random casual message.
+- **Clean Translucent UI:** Lightweight window that blends naturally with your desktop wallpaper (including Wallpaper Engine).
+- **Optional Password & Kick Control:** Lock your lobby with a password, or kick AFK/unwanted players with one click if you're the Host.
+- **Auto-Reconnect:** Brief Wi-Fi hiccup? tetheRing automatically reconnects and keeps your virtual IP so you don't lose your spot.
+- **Mini Room Chat & Desktop Pings:** Built-in chat plus 1-click **Ping** to check live latency (ms) and nudge friends with top-right floating notifications even while minimized.
 - **System Tray Friendly:** Hit `—` to tuck tetheRing neatly into your taskbar tray while you game.
 - **Chill Update Checker (`⋯` Menu):** Silently checks for newer releases on startup without ever forcing you to update. Download only when *you* feel like it.
 
@@ -53,7 +53,7 @@ Grab **`tetheRing.exe`** from the [**Latest Release**](https://github.com/Risyad
 #### 3. Join a Room
 1. Open `tetheRing.exe`, switch to the **Join** tab, paste the Room Code (and password if locked), and hit **Join Room**.
 2. Once the room is found, type your nickname and hit **Join LAN**.
-3. In your game, open **Join LAN / Direct Connect** and type the Host's Virtual IP: **`10.99.0.1`** (plus the game port if your game asks for one).
+3. In your game, open **Join LAN / Direct Connect** and type the **Host's Virtual IP** shown in the room (for example `10.42.0.1` — click any IP in tetheRing to copy it, plus add the game port if your game asks for one).
 
 That's it. You're in.
 
@@ -73,7 +73,7 @@ You can simply click **More info → Run anyway**, **OR** (totally optional) ins
 ### Quick FAQ
 
 - **Why does it ask for Administrator permission?**
-  Just like plugging in a physical USB Ethernet adapter, Windows requires admin rights to spin up the virtual LAN adapter (`10.99.0.x`) and allow LAN game traffic through Windows Firewall. When you click **Disconnect** or close the app, the adapter shuts down cleanly.
+  Just like plugging in a physical USB Ethernet adapter, Windows requires admin rights to spin up the virtual LAN adapter (`10.x.0.x`) and allow LAN game traffic through Windows Firewall. When you click **Disconnect** or close the app, the adapter shuts down cleanly.
 - **Does this work with any game?**
   If the game supports **LAN play** or **Direct IP Connect** on Windows, it should work right out of the box.
 - **Do I have to update every time a new version drops?**
