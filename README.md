@@ -1,6 +1,19 @@
-# tetheRing
+<p align="center">
+  <img src="tetheRing_with_router.png" alt="tetheRing" width="140" />
+</p>
 
-**An invisible, encrypted Ethernet cable between you and your friends — no accounts, no servers to rent, no port-forwarding headaches.**
+<h1 align="center">tetheRing</h1>
+
+<p align="center">
+  <strong>An invisible, encrypted Ethernet cable between you and your friends — no accounts, no servers to rent, no port-forwarding headaches.</strong>
+</p>
+
+<p align="center">
+  <em>Free &amp; built for friends. If tetheRing saved your game night:</em><br /><br />
+  <a href="https://saweria.co/risyadrr" target="_blank">
+    <img src="saweria.png" alt="Support on Saweria" height="48" />
+  </a>
+</p>
 
 ---
 
@@ -31,10 +44,12 @@ No sign-ups. No subscriptions. No touching your router settings.
 
 - **Single Standalone `.exe`:** Download, double-click, play. No installer, no extra runtimes needed.
 - **Clean Translucent UI:** Lightweight window that blends naturally with your desktop wallpaper (including Wallpaper Engine).
-- **Optional Password & Kick Control:** Lock your lobby with a password, or kick AFK/unwanted players with one click if you're the Host.
+- **Smoother Game Traffic:** Dedicated low-latency UDP path for real-time game packets to keep matches responsive.
+- **Password, 1-Click Room Lock & Kick Control:** Protect your lobby with a password, lock the room with one click once everyone is in (while still allowing disconnected friends to auto-reconnect), or kick unwanted players if you're the Host.
+- **Faster Room Code & Quick IP Copy:** Auto-formats Room Codes (`RXXX-XXXX`) with a one-click **Paste** button, plus one-click virtual IP copying and member status tooltips (`You`, `Direct P2P`, `Relay`).
 - **Auto-Reconnect:** Brief Wi-Fi hiccup? tetheRing automatically reconnects and keeps your virtual IP so you don't lose your spot.
-- **Mini Room Chat & Desktop Pings:** Built-in chat plus 1-click **Ping** to check live latency (ms) and nudge friends with top-right floating notifications even while minimized.
-- **System Tray Friendly:** Hit `—` to tuck tetheRing neatly into your taskbar tray while you game.
+- **Mini Room Chat, Pings & Quiet Mode:** Built-in chat plus 1-click **Ping** with multi-monitor floating notifications, and a **Quiet Mode** toggle in the `⋯` menu to mute non-essential popups while keeping critical alerts visible.
+- **Zero Idle CPU & System Tray Friendly:** Hit `—` to tuck tetheRing neatly into your taskbar tray with 0% idle CPU while you game, and clean virtual adapter/firewall teardown on exit.
 - **Chill Update Checker (`⋯` Menu):** Silently checks for newer releases on startup without ever forcing you to update. Download only when *you* feel like it.
 
 ---
@@ -67,6 +82,14 @@ You can simply click **More info → Run anyway**, **OR** (totally optional) ins
 1. Double-click `tetheRing_Cert.cer` → **Install Certificate**.
 2. Choose **Current User** → **Place all certificates in the following store** → **Browse** → **Trusted Root Certification Authorities**.
 3. Click **Next → Finish**.
+
+---
+
+### Support tetheRing
+
+tetheRing is completely free, peer-to-peer, and has no subscriptions or paywalls. If you'd like to buy the developer a coffee or help cover future updates and code-signing certificates, you can support the project here:
+
+- **Saweria:** [saweria.co/risyadrr](https://saweria.co/risyadrr)
 
 ---
 
