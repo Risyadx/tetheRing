@@ -26,7 +26,7 @@ Remember the good old days of hauling laptops over to a friend's house so everyo
 Think of it like a **private virtual living room**:
 - When you **Host** a room, tetheRing creates a temporary virtual network adapter on your Windows PC and gives you a private LAN address (`for example: 10.42.0.1`).
 - You get a short 8-character **Room Code** (like `R7K2-9MXP`) and send it to your friends on Discord/WhatsApp.
-- When your friends **Join**, they get `10.42.0.2`, `10.42.0.3`, and so on.
+- When your friends **Join**, they get `10.42.0.2`, `10.42.0.3`, and so on (up to 8 players per room).
 - To Windows and your games, it looks like everyone is sitting on the same couch plugged into the exact same router.
 
 No sign-ups. No subscriptions. No touching your router settings.
@@ -46,7 +46,7 @@ No sign-ups. No subscriptions. No touching your router settings.
 - **Clean Translucent UI:** Lightweight window that blends naturally with your desktop wallpaper (including Wallpaper Engine).
 - **Smoother Game Traffic:** Dedicated low-latency UDP path for real-time game packets to keep matches responsive.
 - **Password, 1-Click Room Lock & Kick Control:** Protect your lobby with a password, lock the room with one click once everyone is in (while still allowing disconnected friends to auto-reconnect), or kick unwanted players if you're the Host.
-- **Faster Room Code & Quick IP Copy:** Auto-formats Room Codes (`RXXX-XXXX`) with a one-click **Paste** button, plus one-click virtual IP copying and member status tooltips (`You`, `Direct P2P`, `Relay`).
+- **Faster Room Code, Quick IP Copy & Live Ping:** Auto-formats Room Codes (`RXXX-XXXX`) with a one-click **Paste** button, one-click virtual IP copying, real-time ping & `DIRECT` / `RELAY` tracking, and member status tooltips (`You`, `Direct P2P`, `Relay`).
 - **Auto-Reconnect:** Brief Wi-Fi hiccup? tetheRing automatically reconnects and keeps your virtual IP so you don't lose your spot.
 - **Mini Room Chat, Pings & Quiet Mode:** Built-in chat plus 1-click **Ping** with multi-monitor floating notifications, and a **Quiet Mode** toggle in the `⋯` menu to mute non-essential popups while keeping critical alerts visible.
 - **Zero Idle CPU & System Tray Friendly:** Hit `—` to tuck tetheRing neatly into your taskbar tray with 0% idle CPU while you game, and clean virtual adapter/firewall teardown on exit.
