@@ -49,6 +49,7 @@ No sign-ups. No subscriptions. No touching your router settings.
 - **Faster Room Code, Quick IP Copy & Live Ping:** Auto-formats Room Codes (`RXXX-XXXX`) with a one-click **Paste** button, one-click virtual IP copying, real-time ping & `DIRECT` / `RELAY` tracking, and member status tooltips (`You`, `Direct P2P`, `Relay`).
 - **Auto-Reconnect:** Brief Wi-Fi hiccup? tetheRing automatically reconnects and keeps your virtual IP so you don't lose your spot.
 - **Mini Room Chat, Pings & Quiet Mode:** Built-in chat plus 1-click **Ping** with multi-monitor floating notifications, and a **Quiet Mode** toggle in the `⋯` menu to mute non-essential popups while keeping critical alerts visible.
+- **Discord Rich Presence:** Automatically shares your tetheRing room status, nickname, and supported game activity (with game icons and live server names for SA-MP & MTA) on Discord — toggle it on or off anytime in the `⋯` menu.
 - **Zero Idle CPU & System Tray Friendly:** Hit `—` to tuck tetheRing neatly into your taskbar tray with 0% idle CPU while you game, and clean virtual adapter/firewall teardown on exit.
 - **Chill Update Checker (`⋯` Menu):** Silently checks for newer releases on startup without ever forcing you to update. Download only when *you* feel like it.
 
